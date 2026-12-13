@@ -1,0 +1,16 @@
+deit_tiny epoch 1 step 100/781 loss 0.060
+deit_tiny epoch 1 step 200/781 loss 0.066
+deit_tiny epoch 1 step 300/781 loss 0.070
+deit_tiny epoch 1 step 400/781 loss 0.067
+deit_tiny epoch 1 step 500/781 loss 0.063
+deit_tiny epoch 1 step 600/781 loss 0.051
+deit_tiny epoch 1 step 700/781 loss 0.064
+CONTROL deit_tiny {'acc_before': 0.9492, 'acc_after': 0.9518, 'gain_points': 0.25999999999999357}
+resnet18 epoch 1 step 100/781 loss 0.080
+resnet18 epoch 1 step 200/781 loss 0.101
+resnet18 epoch 1 step 300/781 loss 0.100
+resnet18 epoch 1 step 400/781 loss 0.091
+resnet18 epoch 1 step 500/781 loss 0.099
+resnet18 epoch 1 step 600/781 loss 0.076
+resnet18 epoch 1 step 700/781 loss 0.082
+CONTROL resnet18 {'acc_before': 0.9467, 'acc_after': 0.9502, 'gain_points': 0.35000000000000586}

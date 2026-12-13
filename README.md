@@ -3,8 +3,9 @@
 We compress **ResNet-18** (a CNN) and **DeiT-Tiny** (a Vision Transformer), both fine-tuned on
 **CIFAR-10**, and ask two questions:
 
-1. **Method:** is it better to choose what to keep from the weights (**truncated SVD**) or from the
-   layer's outputs on real images (**activation PCA**)?
+1. **Method:** is it better to choose what to keep from the weights alone (the **weights-only
+   baseline**, truncated SVD) or from the layer's outputs on real images (the **data-aware approach**,
+   activation PCA)?
 2. **Architecture:** which of the two models is easier to compress?
 
 ## How it works
@@ -12,7 +13,7 @@ We compress **ResNet-18** (a CNN) and **DeiT-Tiny** (a Vision Transformer), both
 Each target layer `y = Wx + b`, with `W` of size `m × n`, is replaced by two thin layers
 `y ≈ A(Bx) + b'`, with `A` of size `m × k` and `B` of size `k × n`. This costs `k(m+n)` weights instead of `mn`.
 
-| | Weight SVD | Activation PCA |
+| | Weights-only baseline: weight SVD | Data-aware approach: activation PCA |
 | --- | --- | --- |
 | Directions come from | `W` itself (no data) | the covariance of the layer's outputs on 500 training images |
 | Factors | `A = U_k Σ_k`, `B = V_kᵀ` | `A = U_k`, `B = U_kᵀ W` |
@@ -61,7 +62,12 @@ results in another folder.
 | `3_sweep.py` | Compresses both models with both methods at every size |
 | `4_recovery.py` | One epoch of fine-tuning for each compressed model |
 | `5_sensitivity.py` | Compresses one layer at a time |
+| `iterative_compress.py` | Extra experiment: compress DeiT-Tiny gradually, retraining between cuts |
+| `one_step_compress.py` | Its comparison: one cut to the same size, with the same training |
+| `control_extra_epoch.py` | Control: one extra epoch on the uncompressed models |
 | `results/`, `logs/` | Numbers, figures and run logs |
+
+The last three scripts are not part of `run_all.sh`. After step 1, run them with `./env/bin/python <script>`.
 
 ## Findings
 
@@ -81,7 +87,7 @@ Holding 90% of the weight energy takes about 60% of the directions (0.59 ResNet-
 Holding 90% of the output variance takes only 0.27 and 0.37. The weights use many directions, but real
 images exercise far fewer. ResNet-18's last convolution needs just 3%.
 
-### Activation PCA beats weight SVD
+### The data-aware approach beats the weights-only baseline
 
 ![Accuracy against parameters kept](results/exp2_accuracy_vs_params.png)
 
@@ -114,8 +120,9 @@ Part of PCA's lead may come from its bias correction, which SVD does not get. We
 ResNet-18 recovers almost fully and the two methods end close together. DeiT-Tiny recovers only partly,
 and PCA's better starting point still matters.
 
-A control run gave an uncompressed DeiT-Tiny the same extra epoch: it gained 0.26 points (on separately
-retrained baselines). Differences of this size should not be credited to recovery.
+A control run gave each uncompressed model the same extra epoch (on separately retrained baselines):
+ResNet-18 gained 0.35 points and DeiT-Tiny 0.26. Gains of this size should not be credited to recovery,
+but most of the recovery above is far larger.
 
 ### Where the redundancy sits
 
@@ -127,6 +134,25 @@ Compressing one layer at a time ([ResNet-18](results/exp4_sensitivity_resnet18.p
 - **DeiT-Tiny** spreads its sensitivity evenly; no single layer loses more than about 6 points.
 - **Losses compound.** With PCA at 25%, the single-layer losses add to 16 points for ResNet-18, but
   compressing every layer together loses 52.
+
+### Gradual compression did not beat a single cut
+
+Since retraining repairs much of the damage, we tried compressing DeiT-Tiny in steps: a data-aware cut,
+2 epochs of fine-tuning, new PCA statistics from the fine-tuned model, then a deeper cut. The goal was the
+smallest model that stays at 90% accuracy. We then compared it with one cut straight to the same size,
+given the same 4 epochs and learning-rate schedule.
+
+| DeiT-Tiny | Parameters kept | Right after the cut | After fine-tuning |
+| --- | --- | --- | --- |
+| Gradual, round 1 | 51% | 84.4% | 92.1% (2 epochs) |
+| Gradual, round 2 | 37% | 84.0% | 89.2% (4 epochs in total) |
+| One cut | 37% | 68.1% | 89.7% (4 epochs) |
+
+Each gradual cut did far less damage, but with equal training the two approaches ended about equal.
+The smallest model that stayed at or above 90% was round 1, with half the parameters; at 37% both fell just short.
+
+This used baselines retrained on a second machine (DeiT-Tiny: 94.9%), so compare these numbers with each
+other, not with the tables above. Each variant was run once, and the stop rule used the test set.
 
 ### Conclusion
 

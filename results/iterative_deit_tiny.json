@@ -1,0 +1,25 @@
+[
+  {
+    "round": 0,
+    "keep": 1.0,
+    "params": 5501002,
+    "params_frac": 1.0,
+    "acc_after": 0.9492
+  },
+  {
+    "round": 1,
+    "keep": 0.5,
+    "params": 2828362,
+    "params_frac": 0.5141539668591286,
+    "acc_before": 0.8441,
+    "acc_after": 0.9209
+  },
+  {
+    "round": 2,
+    "keep": 0.35,
+    "params": 2026570,
+    "params_frac": 0.36840015691686717,
+    "acc_before": 0.8403,
+    "acc_after": 0.8917
+  }
+]

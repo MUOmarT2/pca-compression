@@ -1,0 +1,8 @@
+{
+  "keep": 0.35,
+  "params": 2026570,
+  "params_frac": 0.36840015691686717,
+  "acc_after_cut": 0.681,
+  "acc_after_2_epochs": 0.8836,
+  "acc_after_4_epochs": 0.897
+}

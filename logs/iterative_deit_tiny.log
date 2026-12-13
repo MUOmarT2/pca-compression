@@ -1,0 +1,34 @@
+START {'round': 0, 'keep': 1.0, 'params': 5501002, 'params_frac': 1.0, 'acc_after': 0.9492}
+ROUND 1 keep 0.5: after PCA cut 0.8441
+round1 epoch 1 step 100/781 loss 0.349
+round1 epoch 1 step 200/781 loss 0.298
+round1 epoch 1 step 300/781 loss 0.281
+round1 epoch 1 step 400/781 loss 0.263
+round1 epoch 1 step 500/781 loss 0.264
+round1 epoch 1 step 600/781 loss 0.236
+round1 epoch 1 step 700/781 loss 0.223
+round1 epoch 2 step 100/781 loss 0.179
+round1 epoch 2 step 200/781 loss 0.169
+round1 epoch 2 step 300/781 loss 0.170
+round1 epoch 2 step 400/781 loss 0.170
+round1 epoch 2 step 500/781 loss 0.167
+round1 epoch 2 step 600/781 loss 0.162
+round1 epoch 2 step 700/781 loss 0.163
+RESULT {"round": 1, "keep": 0.5, "params": 2828362, "params_frac": 0.5141539668591286, "acc_before": 0.8441, "acc_after": 0.9209}
+ROUND 2 keep 0.35: after PCA cut 0.8403
+round2 epoch 1 step 100/781 loss 0.366
+round2 epoch 1 step 200/781 loss 0.373
+round2 epoch 1 step 300/781 loss 0.329
+round2 epoch 1 step 400/781 loss 0.331
+round2 epoch 1 step 500/781 loss 0.321
+round2 epoch 1 step 600/781 loss 0.298
+round2 epoch 1 step 700/781 loss 0.278
+round2 epoch 2 step 100/781 loss 0.236
+round2 epoch 2 step 200/781 loss 0.236
+round2 epoch 2 step 300/781 loss 0.239
+round2 epoch 2 step 400/781 loss 0.242
+round2 epoch 2 step 500/781 loss 0.237
+round2 epoch 2 step 600/781 loss 0.226
+round2 epoch 2 step 700/781 loss 0.228
+RESULT {"round": 2, "keep": 0.35, "params": 2026570, "params_frac": 0.36840015691686717, "acc_before": 0.8403, "acc_after": 0.8917}
+BEST {"round": 1, "keep": 0.5, "params": 2828362, "params_frac": 0.5141539668591286, "acc_before": 0.8441, "acc_after": 0.9209}

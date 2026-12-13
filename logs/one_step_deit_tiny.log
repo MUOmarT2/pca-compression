@@ -1,0 +1,31 @@
+CUT {'keep': 0.35, 'params': 2026570, 'params_frac': 0.36840015691686717, 'acc_after_cut': 0.681}
+block1 epoch 1 step 100/781 loss 0.708
+block1 epoch 1 step 200/781 loss 0.471
+block1 epoch 1 step 300/781 loss 0.446
+block1 epoch 1 step 400/781 loss 0.435
+block1 epoch 1 step 500/781 loss 0.390
+block1 epoch 1 step 600/781 loss 0.380
+block1 epoch 1 step 700/781 loss 0.347
+block1 epoch 2 step 100/781 loss 0.315
+block1 epoch 2 step 200/781 loss 0.321
+block1 epoch 2 step 300/781 loss 0.314
+block1 epoch 2 step 400/781 loss 0.290
+block1 epoch 2 step 500/781 loss 0.300
+block1 epoch 2 step 600/781 loss 0.275
+block1 epoch 2 step 700/781 loss 0.284
+RESULT {'keep': 0.35, 'params': 2026570, 'params_frac': 0.36840015691686717, 'acc_after_cut': 0.681, 'acc_after_2_epochs': 0.8836}
+block2 epoch 1 step 100/781 loss 0.277
+block2 epoch 1 step 200/781 loss 0.294
+block2 epoch 1 step 300/781 loss 0.314
+block2 epoch 1 step 400/781 loss 0.303
+block2 epoch 1 step 500/781 loss 0.285
+block2 epoch 1 step 600/781 loss 0.284
+block2 epoch 1 step 700/781 loss 0.284
+block2 epoch 2 step 100/781 loss 0.236
+block2 epoch 2 step 200/781 loss 0.224
+block2 epoch 2 step 300/781 loss 0.231
+block2 epoch 2 step 400/781 loss 0.232
+block2 epoch 2 step 500/781 loss 0.223
+block2 epoch 2 step 600/781 loss 0.217
+block2 epoch 2 step 700/781 loss 0.226
+RESULT {'keep': 0.35, 'params': 2026570, 'params_frac': 0.36840015691686717, 'acc_after_cut': 0.681, 'acc_after_2_epochs': 0.8836, 'acc_after_4_epochs': 0.897}

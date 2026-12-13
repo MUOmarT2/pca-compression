@@ -1,0 +1,12 @@
+{
+  "deit_tiny": {
+    "acc_before": 0.9492,
+    "acc_after": 0.9518,
+    "gain_points": 0.25999999999999357
+  },
+  "resnet18": {
+    "acc_before": 0.9467,
+    "acc_after": 0.9502,
+    "gain_points": 0.35000000000000586
+  }
+}
