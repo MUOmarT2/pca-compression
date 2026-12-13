@@ -1,0 +1,6 @@
+           weight_rank90_frac  ...  output_var_kept_50
+model                          ...                    
+deit_tiny            0.638346  ...            0.888858
+resnet18             0.594531  ...            0.949821
+
+[2 rows x 4 columns]

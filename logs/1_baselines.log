@@ -1,0 +1,30 @@
+resnet18 epoch 1 step 100/781 loss 1.075
+resnet18 epoch 1 step 200/781 loss 0.524
+resnet18 epoch 1 step 300/781 loss 0.450
+resnet18 epoch 1 step 400/781 loss 0.400
+resnet18 epoch 1 step 500/781 loss 0.367
+resnet18 epoch 1 step 600/781 loss 0.327
+resnet18 epoch 1 step 700/781 loss 0.294
+resnet18 epoch 2 step 100/781 loss 0.192
+resnet18 epoch 2 step 200/781 loss 0.171
+resnet18 epoch 2 step 300/781 loss 0.139
+resnet18 epoch 2 step 400/781 loss 0.132
+resnet18 epoch 2 step 500/781 loss 0.131
+resnet18 epoch 2 step 600/781 loss 0.110
+resnet18 epoch 2 step 700/781 loss 0.122
+resnet18 {'test_acc': 0.9447, 'params': 11181642, 'file_mb': 44.804555, 'train_minutes': 27.89418032169342, 'epochs': 2}
+deit_tiny epoch 1 step 100/781 loss 1.577
+deit_tiny epoch 1 step 200/781 loss 0.454
+deit_tiny epoch 1 step 300/781 loss 0.352
+deit_tiny epoch 1 step 400/781 loss 0.295
+deit_tiny epoch 1 step 500/781 loss 0.272
+deit_tiny epoch 1 step 600/781 loss 0.240
+deit_tiny epoch 1 step 700/781 loss 0.211
+deit_tiny epoch 2 step 100/781 loss 0.126
+deit_tiny epoch 2 step 200/781 loss 0.118
+deit_tiny epoch 2 step 300/781 loss 0.108
+deit_tiny epoch 2 step 400/781 loss 0.093
+deit_tiny epoch 2 step 500/781 loss 0.093
+deit_tiny epoch 2 step 600/781 loss 0.091
+deit_tiny epoch 2 step 700/781 loss 0.087
+deit_tiny {'test_acc': 0.9534, 'params': 5501002, 'file_mb': 22.059983, 'train_minutes': 10.663438773155212, 'epochs': 2}

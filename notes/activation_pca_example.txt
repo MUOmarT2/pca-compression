@@ -1,0 +1,56 @@
+HOW ACTIVATION PCA COMPRESSES A LAYER: a small example
+
+The layer: 3 inputs, 3 outputs, y = W x   (no bias)
+
+        | 1  0  0 |
+    W = | 2  1  0 |        9 weights
+        | 2  0  1 |
+
+On real data, x1 is large and x2, x3 are tiny.
+
+
+STEP 1: run data through and look at the outputs
+
+    x = ( 3,  0.1, -0.1)   ->   y = ( 3,  6.1,  5.9)
+    x = (-2, -0.1,  0.1)   ->   y = (-2, -4.1, -3.9)
+    x = ( 1,  0,    0.1)   ->   y = ( 1,  2,    2.1)
+
+Every output is close to some number times (1, 2, 2).
+The outputs move along essentially ONE direction.
+
+
+STEP 2: PCA finds that direction (length 1)
+
+    u = (1, 2, 2) / 3
+
+
+STEP 3: split the layer into two thin ones
+
+    B = u^T W = (3, 0.67, 0.67)     3 weights
+    A = u     = (0.33, 0.67, 0.67)  3 weights
+
+    first layer:    z = B x     (a single number)
+    second layer:   y = A z     (back to 3 numbers)
+
+
+CHECK with x = (3, 0.1, -0.1)
+
+    z = 3(3) + 0.67(0.1) + 0.67(-0.1) = 9
+    y = 9 x (0.33, 0.67, 0.67)       = (3, 6, 6)
+    original                         = (3, 6.1, 5.9)
+
+6 weights instead of 9, and the error is only (0, 0.1, -0.1).
+
+
+WHY IT HELPS
+The variance tells us WHICH directions the outputs use. We keep those
+and never compute the rest.
+
+BIAS
+This example assumes outputs average to zero. In the real code the
+average output is added back through the bias, so only the variation
+around the average is compressed.
+
+REAL SIZE
+One DeiT-Tiny layer is 768 x 192 = 147,456 weights. With 76 directions
+it is 76 x (768 + 192) = 72,960 weights, about half.

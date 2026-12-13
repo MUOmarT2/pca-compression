@@ -1,0 +1,96 @@
+resnet18/svd/25% epoch 1 step 100/781 loss 0.723
+resnet18/svd/25% epoch 1 step 200/781 loss 0.423
+resnet18/svd/25% epoch 1 step 300/781 loss 0.379
+resnet18/svd/25% epoch 1 step 400/781 loss 0.344
+resnet18/svd/25% epoch 1 step 500/781 loss 0.321
+resnet18/svd/25% epoch 1 step 600/781 loss 0.310
+resnet18/svd/25% epoch 1 step 700/781 loss 0.306
+{'model': 'resnet18', 'method': 'svd', 'keep': 25, 'baseline_acc': 0.9447, 'acc_before': 0.126, 'acc_after': 0.8889, 'recovered_share': 0.9318431659948699}
+resnet18/svd/50% epoch 1 step 100/781 loss 0.208
+resnet18/svd/50% epoch 1 step 200/781 loss 0.162
+resnet18/svd/50% epoch 1 step 300/781 loss 0.165
+resnet18/svd/50% epoch 1 step 400/781 loss 0.173
+resnet18/svd/50% epoch 1 step 500/781 loss 0.156
+resnet18/svd/50% epoch 1 step 600/781 loss 0.140
+resnet18/svd/50% epoch 1 step 700/781 loss 0.127
+{'model': 'resnet18', 'method': 'svd', 'keep': 50, 'baseline_acc': 0.9447, 'acc_before': 0.4325, 'acc_after': 0.9374, 'recovered_share': 0.9857477547832878}
+resnet18/svd/75% epoch 1 step 100/781 loss 0.111
+resnet18/svd/75% epoch 1 step 200/781 loss 0.127
+resnet18/svd/75% epoch 1 step 300/781 loss 0.138
+resnet18/svd/75% epoch 1 step 400/781 loss 0.123
+resnet18/svd/75% epoch 1 step 500/781 loss 0.117
+resnet18/svd/75% epoch 1 step 600/781 loss 0.110
+resnet18/svd/75% epoch 1 step 700/781 loss 0.107
+{'model': 'resnet18', 'method': 'svd', 'keep': 75, 'baseline_acc': 0.9447, 'acc_before': 0.9077, 'acc_after': 0.9451, 'recovered_share': 1.0108108108108127}
+resnet18/pca/25% epoch 1 step 100/781 loss 0.375
+resnet18/pca/25% epoch 1 step 200/781 loss 0.322
+resnet18/pca/25% epoch 1 step 300/781 loss 0.298
+resnet18/pca/25% epoch 1 step 400/781 loss 0.274
+resnet18/pca/25% epoch 1 step 500/781 loss 0.255
+resnet18/pca/25% epoch 1 step 600/781 loss 0.248
+resnet18/pca/25% epoch 1 step 700/781 loss 0.241
+{'model': 'resnet18', 'method': 'pca', 'keep': 25, 'baseline_acc': 0.9447, 'acc_before': 0.4247, 'acc_after': 0.9035, 'recovered_share': 0.9207692307692307}
+resnet18/pca/50% epoch 1 step 100/781 loss 0.134
+resnet18/pca/50% epoch 1 step 200/781 loss 0.136
+resnet18/pca/50% epoch 1 step 300/781 loss 0.133
+resnet18/pca/50% epoch 1 step 400/781 loss 0.133
+resnet18/pca/50% epoch 1 step 500/781 loss 0.136
+resnet18/pca/50% epoch 1 step 600/781 loss 0.116
+resnet18/pca/50% epoch 1 step 700/781 loss 0.117
+{'model': 'resnet18', 'method': 'pca', 'keep': 50, 'baseline_acc': 0.9447, 'acc_before': 0.9134, 'acc_after': 0.9396, 'recovered_share': 0.8370607028753996}
+resnet18/pca/75% epoch 1 step 100/781 loss 0.102
+resnet18/pca/75% epoch 1 step 200/781 loss 0.111
+resnet18/pca/75% epoch 1 step 300/781 loss 0.115
+resnet18/pca/75% epoch 1 step 400/781 loss 0.114
+resnet18/pca/75% epoch 1 step 500/781 loss 0.102
+resnet18/pca/75% epoch 1 step 600/781 loss 0.088
+resnet18/pca/75% epoch 1 step 700/781 loss 0.093
+{'model': 'resnet18', 'method': 'pca', 'keep': 75, 'baseline_acc': 0.9447, 'acc_before': 0.9383, 'acc_after': 0.9468, 'recovered_share': 1.3281250000000004}
+deit_tiny/svd/25% epoch 1 step 100/781 loss 2.264
+deit_tiny/svd/25% epoch 1 step 200/781 loss 1.822
+deit_tiny/svd/25% epoch 1 step 300/781 loss 1.584
+deit_tiny/svd/25% epoch 1 step 400/781 loss 1.479
+deit_tiny/svd/25% epoch 1 step 500/781 loss 1.401
+deit_tiny/svd/25% epoch 1 step 600/781 loss 1.377
+deit_tiny/svd/25% epoch 1 step 700/781 loss 1.346
+{'model': 'deit_tiny', 'method': 'svd', 'keep': 25, 'baseline_acc': 0.9534, 'acc_before': 0.1011, 'acc_after': 0.5225, 'recovered_share': 0.4944268450076264}
+deit_tiny/svd/50% epoch 1 step 100/781 loss 2.044
+deit_tiny/svd/50% epoch 1 step 200/781 loss 1.023
+deit_tiny/svd/50% epoch 1 step 300/781 loss 0.795
+deit_tiny/svd/50% epoch 1 step 400/781 loss 0.680
+deit_tiny/svd/50% epoch 1 step 500/781 loss 0.641
+deit_tiny/svd/50% epoch 1 step 600/781 loss 0.605
+deit_tiny/svd/50% epoch 1 step 700/781 loss 0.578
+{'model': 'deit_tiny', 'method': 'svd', 'keep': 50, 'baseline_acc': 0.9534, 'acc_before': 0.0986, 'acc_after': 0.801, 'recovered_share': 0.8217126813289659}
+deit_tiny/svd/75% epoch 1 step 100/781 loss 0.981
+deit_tiny/svd/75% epoch 1 step 200/781 loss 0.380
+deit_tiny/svd/75% epoch 1 step 300/781 loss 0.319
+deit_tiny/svd/75% epoch 1 step 400/781 loss 0.288
+deit_tiny/svd/75% epoch 1 step 500/781 loss 0.263
+deit_tiny/svd/75% epoch 1 step 600/781 loss 0.254
+deit_tiny/svd/75% epoch 1 step 700/781 loss 0.248
+{'model': 'deit_tiny', 'method': 'svd', 'keep': 75, 'baseline_acc': 0.9534, 'acc_before': 0.355, 'acc_after': 0.9065, 'recovered_share': 0.921624331550802}
+deit_tiny/pca/25% epoch 1 step 100/781 loss 1.118
+deit_tiny/pca/25% epoch 1 step 200/781 loss 0.742
+deit_tiny/pca/25% epoch 1 step 300/781 loss 0.663
+deit_tiny/pca/25% epoch 1 step 400/781 loss 0.621
+deit_tiny/pca/25% epoch 1 step 500/781 loss 0.581
+deit_tiny/pca/25% epoch 1 step 600/781 loss 0.565
+deit_tiny/pca/25% epoch 1 step 700/781 loss 0.550
+{'model': 'deit_tiny', 'method': 'pca', 'keep': 25, 'baseline_acc': 0.9534, 'acc_before': 0.4683, 'acc_after': 0.8077, 'recovered_share': 0.6996495567924138}
+deit_tiny/pca/50% epoch 1 step 100/781 loss 0.357
+deit_tiny/pca/50% epoch 1 step 200/781 loss 0.299
+deit_tiny/pca/50% epoch 1 step 300/781 loss 0.274
+deit_tiny/pca/50% epoch 1 step 400/781 loss 0.254
+deit_tiny/pca/50% epoch 1 step 500/781 loss 0.218
+deit_tiny/pca/50% epoch 1 step 600/781 loss 0.223
+deit_tiny/pca/50% epoch 1 step 700/781 loss 0.209
+{'model': 'deit_tiny', 'method': 'pca', 'keep': 50, 'baseline_acc': 0.9534, 'acc_before': 0.8505, 'acc_after': 0.9099, 'recovered_share': 0.5772594752186591}
+deit_tiny/pca/75% epoch 1 step 100/781 loss 0.173
+deit_tiny/pca/75% epoch 1 step 200/781 loss 0.160
+deit_tiny/pca/75% epoch 1 step 300/781 loss 0.134
+deit_tiny/pca/75% epoch 1 step 400/781 loss 0.132
+deit_tiny/pca/75% epoch 1 step 500/781 loss 0.123
+deit_tiny/pca/75% epoch 1 step 600/781 loss 0.121
+deit_tiny/pca/75% epoch 1 step 700/781 loss 0.114
+{'model': 'deit_tiny', 'method': 'pca', 'keep': 75, 'baseline_acc': 0.9534, 'acc_before': 0.92, 'acc_after': 0.9403, 'recovered_share': 0.6077844311377244}

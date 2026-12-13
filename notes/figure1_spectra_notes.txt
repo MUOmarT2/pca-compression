@@ -1,0 +1,24 @@
+FIGURE 1: results/exp1_spectra.png
+(left column = ResNet-18, right column = DeiT-Tiny, one line per layer)
+
+Start with a layer's weight matrix W. No images or other data are involved.
+
+We run SVD on it, which gives three matrices:
+
+    W = U  Sigma  V^T
+
+We only look at Sigma. It is a diagonal matrix, and the values on its
+diagonal are the singular values, sorted from largest to smallest.
+
+FIRST ROW
+    Draws those singular values, each divided by the largest one in that
+    layer (log scale).
+
+SECOND ROW
+    Draws the energy built from the same values: square each one, keep a
+    running total, and divide by the sum of all the squares.
+
+    It answers: what share of the strongest directions do I need to keep
+    to hold a given share of the energy (the dashed line is 90%)?
+
+    This is the energy of the WEIGHTS, not of the layer's outputs.

@@ -1,0 +1,12 @@
+# exact environment of the original Linux run (use environment.yml instead)
+environment_full_linux.yml
+
+# created locally by running the project
+env/
+data/
+hf_cache/
+checkpoints/
+results_reference/
+
+__pycache__/
+.DS_Store

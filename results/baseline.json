@@ -1,0 +1,16 @@
+{
+  "resnet18": {
+    "test_acc": 0.9447,
+    "params": 11181642,
+    "file_mb": 44.804555,
+    "train_minutes": 27.89418032169342,
+    "epochs": 2
+  },
+  "deit_tiny": {
+    "test_acc": 0.9534,
+    "params": 5501002,
+    "file_mb": 22.059983,
+    "train_minutes": 10.663438773155212,
+    "epochs": 2
+  }
+}
